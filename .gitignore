@@ -1,0 +1,25 @@
+# --- Large data files (fetch with download_data.R) ---
+r_scripts/L1000_drugs_reduced.RData
+r_scripts/L1000_drugs_reduced_old.RData
+r_scripts/L1000_shRNA_reduced.RData
+r_scripts/stitch_old.RData
+data/tcga/
+
+# --- Original web app and scratch material (not part of the R-tool repo) ---
+webapp/
+auxillary_versions/
+*.pdf
+
+# --- Analysis outputs and run artefacts ---
+results/
+**/job_*/
+**/timelog.txt
+**/php.log
+
+# --- R session files ---
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj

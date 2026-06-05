@@ -1,0 +1,22 @@
+﻿[
+  {
+    "Row": "PAAPFA",
+    "ALKmut": "0",
+    "MYCN": "0",
+    "age": "1762",
+    "deletion11q": "1",
+    "gain17q": "0",
+    "high risk": "1",
+    "intermediate risk": "0"
+  },
+  {
+    "Row": "PACLJN",
+    "ALKmut": "0",
+    "MYCN": "0",
+    "age": "1475",
+    "deletion11q": "0",
+    "gain17q": "0",
+    "high risk": "1",
+    "intermediate risk": "0"
+  }
+]
