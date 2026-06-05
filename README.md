@@ -196,7 +196,10 @@ the rest — yielding the ranked target list.
 
 ## License
 
-The code is released for academic and research use. Please cite the publication
-above. The bundled demo and L1000-derived data originate from public resources
+The TargetTranslator source code is released under the **MIT License** — see
+[LICENSE](LICENSE). If you use the tool in your work, please cite the
+publication above.
+
+The bundled demo and L1000-derived data originate from public resources
 (R2, NIH-TARGET, LINCS/L1000, STITCH) and remain subject to their respective
 terms of use.
