@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TargetTranslator — service retired</title>
+<meta name="description" content="The TargetTranslator web service has been retired. The tool is now available as open-source R code on GitHub.">
+<meta name="robots" content="index, follow">
+<style>
+  :root {
+    --ink: #1c2530;
+    --muted: #5b6b7c;
+    --teal: #1f9b8e;
+    --teal-dark: #15756b;
+    --accent: #e8743b;
+    --line: #e4e9ee;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: linear-gradient(160deg, #f5f8fa 0%, #eef3f6 40%, #e7eef1 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .card {
+    background: var(--card);
+    max-width: 660px;
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 18px 48px rgba(28, 37, 48, 0.08);
+    padding: 48px 48px 40px;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--teal-dark);
+    background: rgba(31, 155, 142, 0.10);
+    border: 1px solid rgba(31, 155, 142, 0.25);
+    border-radius: 999px;
+    padding: 5px 12px;
+    margin-bottom: 22px;
+  }
+  h1 {
+    font-size: 30px;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+  h1 .dot { color: var(--teal); }
+  .tagline {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0 0 28px;
+  }
+  .notice {
+    font-size: 17px;
+    margin: 0 0 14px;
+  }
+  p { margin: 0 0 16px; color: #2c3845; }
+  .muted { color: var(--muted); font-size: 15px; }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 28px 0 8px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary {
+    background: var(--teal);
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(31, 155, 142, 0.30);
+  }
+  .btn-primary:hover { background: var(--teal-dark); }
+  .btn-secondary {
+    background: #fff;
+    color: var(--ink);
+    border: 1px solid var(--line);
+  }
+  .btn-secondary:hover { border-color: #c9d3da; }
+  .btn svg { width: 18px; height: 18px; }
+  .divider { height: 1px; background: var(--line); margin: 32px 0 24px; }
+  .cite-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .cite {
+    font-size: 14px;
+    color: #34414f;
+    background: #f7fafb;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .cite a { color: var(--teal-dark); }
+  footer {
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  a { color: var(--teal-dark); }
+  @media (max-width: 520px) {
+    .card { padding: 32px 24px 28px; }
+    h1 { font-size: 25px; }
+    .actions { flex-direction: column; }
+    .btn { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Service retired</span>
+    <h1>TargetTranslator<span class="dot">.</span></h1>
+    <p class="tagline">Integrative discovery of candidate drug targets from cancer omics data.</p>
+
+    <p class="notice">The TargetTranslator web service has been permanently decommissioned.</p>
+    <p>Thank you to everyone who used the tool over the years. The online application
+       is no longer maintained, but the method lives on: the complete algorithm is
+       now available as <strong>open-source R code</strong>, which you can download
+       and run on your own data.</p>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/Targettranslator/targettranslator">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+            0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
+            -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66
+            .07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15
+            -.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0
+            1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82
+            1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01
+            1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+        View the tool on GitHub
+      </a>
+      <a class="btn btn-secondary" href="https://doi.org/10.1038/s41467-019-13817-8">
+        Read the publication
+      </a>
+    </div>
+    <p class="muted">Repository: <a href="https://github.com/Targettranslator/targettranslator">github.com/Targettranslator/targettranslator</a></p>
+
+    <div class="divider"></div>
+
+    <div class="cite-label">If you use TargetTranslator, please cite</div>
+    <div class="cite">
+      Almstedt E, Elgendy R, Hekmati N, <em>et&nbsp;al.</em>
+      <strong>Integrative discovery of treatments for high-risk neuroblastoma.</strong>
+      <em>Nature Communications</em> <strong>11</strong>, 71 (2020).
+      <a href="https://doi.org/10.1038/s41467-019-13817-8">doi.org/10.1038/s41467-019-13817-8</a>
+    </div>
+
+    <footer>
+      &copy; The TargetTranslator authors. The tool is provided for academic and research use.
+    </footer>
+  </main>
+</body>
+</html>

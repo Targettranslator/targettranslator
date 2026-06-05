@@ -177,6 +177,23 @@ two-sample Kolmogorov–Smirnov test to ask, for every protein target in the
 STITCH network, whether the compounds known to hit that target score higher than
 the rest — yielding the ranked target list.
 
+## Limitations and notes
+
+* **Drug perturbations only.** The original web app exposed a choice between the
+  LINCS/L1000 **drug** and **shRNA** perturbation libraries, but this code path
+  is wired exclusively to the drug library (`discover.R` and the runner load the
+  `L1000_drugs_*` data regardless of the `--l1000-type` value). The shRNA data
+  is therefore not included here and the shRNA mode is non-functional.
+* **Data versions.** The L1000 / STITCH data shipped here is the
+  internally-consistent, published-scale set (~19,751 compounds, 14 cell lines,
+  17,086 targets). It reproduces the scale described in the paper; exact
+  numerical results may differ slightly from the historical website depending on
+  package versions.
+* **`DiscriMiner` is archived on CRAN** and is installed from the CRAN source
+  archive, which requires a compiler toolchain (see Requirements).
+* **Memory/time.** Loading the ~2 GB drug library needs several GB of RAM, and
+  the target-enrichment step is the slowest part of a run.
+
 ## License
 
 The code is released for academic and research use. Please cite the publication
