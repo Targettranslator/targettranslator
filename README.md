@@ -196,9 +196,9 @@ the rest — yielding the ranked target list.
 
 ## License
 
-The TargetTranslator source code is released under the **MIT License** — see
-[LICENSE](LICENSE). If you use the tool in your work, please cite the
-publication above.
+The TargetTranslator source code is released under the **GNU General Public
+License v3.0** — see [LICENSE](LICENSE). If you use the tool in your work,
+please cite the publication above.
 
 The bundled demo and L1000-derived data originate from public resources
 (R2, NIH-TARGET, LINCS/L1000, STITCH) and remain subject to their respective
