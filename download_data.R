@@ -9,12 +9,9 @@
 # demo cohorts) and can be fetched with:  Rscript download_data.R --tcga
 #
 # -----------------------------------------------------------------------------
-# BEFORE FIRST USE: set BASE_URL below to wherever you have uploaded the data
-# (e.g. a Zenodo / Figshare record or a GitHub release). Each entry's URL is
-# BASE_URL + the file name unless an absolute URL is given.
-# -----------------------------------------------------------------------------
 
-BASE_URL <- ""   # <-- FILL THIS IN, e.g. "https://zenodo.org/records/XXXXXXX/files/"
+
+BASE_URL <- "http://www.targettranslator.org/data/"
 
 argv  <- commandArgs(trailingOnly = TRUE)
 want_tcga <- "--tcga" %in% argv
